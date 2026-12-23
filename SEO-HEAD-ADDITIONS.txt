@@ -1,0 +1,4 @@
+Optional SEO improvement for index.html. Add inside <head>:
+
+<link rel="canonical" href="https://naseemspt-cell.github.io/YOUR-GITHUB-DOUBLEX.github.io/">
+<meta property="og:url" content="https://naseemspt-cell.github.io/YOUR-GITHUB-DOUBLEX.github.io/">
