@@ -1,0 +1,5 @@
+Uploaded image placement:
+- assets/double-x-logo.webp = first upload (DOUBLE X channel profile artwork)
+- assets/naseem-subhani.webp = second upload (portrait)
+- assets/asad-saleem.webp = third upload (portrait)
+If the portrait names are reversed, ask for the two artist images to be swapped.
